@@ -10,8 +10,6 @@ categories:
   - AI
 ---
 
-# Claude Code Skill 撰寫指南：Anthropic 工程師親授實戰心得
-
 > 本文整理自 Anthropic 技術成員 Thariq Shihipar 的實戰分享，探討如何有效撰寫 Claude Code Skills。
 > 截至 2026 年 6 月，Anthropic 內部已有「數百個」skill 在活躍使用。
 

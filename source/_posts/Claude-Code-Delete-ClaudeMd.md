@@ -1,5 +1,5 @@
 ---
-title: 刪掉你的 CLAUDE.md！別再堆指令了，定期重建才是正解
+title: 刪掉你的 CLAUDE.md！別再堆了，定期重建才是正解
 date: 2026-08-28
 tags:
   - AI
@@ -9,8 +9,6 @@ tags:
 categories:
   - AI
 ---
-
-# 刪掉你的 CLAUDE.md！別再堆指令了，定期重建才是正解
 
 > 本文整理自工程師 Charlie Hills 的部落格文章《Delete your CLAUDE.md》。文章源頭是 Anthropic Claude Code 負責人 Boris Cherny 曾透露：Anthropic 把系統提示砍掉超過 80%，模型反而表現更好（詳見前篇〈[狠砍80％系統指令！Claude Code之父揭AI心法](/2026/08/07/Claude-Code-Prompt-Reduction/)〉）。Charlie Hills 把這個反直覺的建議，變成一套自己也真的跑過一遍的具體操作流程。
 
