@@ -4,13 +4,8 @@
 // 在文章頁輸出 BlogPosting、在首頁輸出 WebSite + Person 的 JSON-LD 結構化資料。
 // 用 after_render:html filter 而不是 injector：injector 的內容在註冊時就固定，無法依頁面變化。
 
-const { stripHTML, truncate, full_url_for } = require('hexo-util');
-
-const AUTHOR = {
-  github: 'https://github.com/Eva813',
-  linkedin: 'https://www.linkedin.com/in/eva-chan-671b82156',
-  avatar: '/images/eva-round.png'
-};
+const { full_url_for } = require('hexo-util');
+const { AUTHOR, toArray, describe } = require('./lib/seo-utils');
 
 function fullUrl(path) {
   return full_url_for.call(hexo, path);
@@ -25,17 +20,6 @@ function person() {
     image: fullUrl(AUTHOR.avatar),
     sameAs: [AUTHOR.github, AUTHOR.linkedin]
   };
-}
-
-function toArray(field) {
-  if (!field) return [];
-  return typeof field.toArray === 'function' ? field.toArray() : [].concat(field);
-}
-
-function describe(page) {
-  if (page.description) return page.description;
-  const source = page.excerpt || page.content || '';
-  return truncate(stripHTML(source).replace(/\s+/g, ' ').trim(), { length: 120 });
 }
 
 function firstImage(page) {
